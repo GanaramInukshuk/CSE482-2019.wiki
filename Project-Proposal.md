@@ -1,8 +1,4 @@
-# Homepage
-
-This wiki shall serve as documentation for gameplay and, if necessary, implementation. The homepage shall also contain a copy of the original project proposal.
-
-## Project Proposal
+# Project Proposal
 
 For use with CSE-482 (Fall 2019)
 
